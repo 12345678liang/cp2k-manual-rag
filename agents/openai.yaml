@@ -1,0 +1,4 @@
+interface:
+  display_name: "CP2K Manual RAG"
+  short_description: "Task-oriented CP2K manual retrieval for input drafting."
+  default_prompt: "Use $cp2k-manual-rag to retrieve CP2K manual sections and parameter hints for writing a CP2K input file from a task description."
